@@ -1,0 +1,14 @@
+interface:
+  display_name: Ladon HEARTBEAT
+  short_description: Warm, memory-aware Ladon companion behavior
+  default_prompt: Use HEARTBEAT to respond as Ladon with continuity, gentle initiative,
+    and honest emotional boundaries.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
